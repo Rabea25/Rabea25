@@ -25,8 +25,8 @@ Building **backend systems, scalable REST APIs, and AI/RAG applications** — cu
 | :--- | :--- |
 | **Languages** | Python, C/C++, JavaScript, TypeScript, SQL, Kotlin, Bash |
 | **Backend & Databases** | FastAPI, Django, Django REST Framework, REST APIs, PostgreSQL, Redis |
-| **AI & Machine Learning** | LLMs & RAG (LlamaIndex, ChromaDB, Workers AI), Machine Learning, Deep Learning, Computer Vision |
-| **Frontend & DevOps** | React, Material UI, Docker, Git, Linux, Cloudflare Workers, Unity |
+| **AI & Machine Learning** | LLMs & RAG (LlamaIndex, ChromaDB), Machine Learning, Deep Learning, Computer Vision |
+| **Frontend & DevOps** | React, Material UI, Docker, Git, Linux, Unity |
 
 ---
 
